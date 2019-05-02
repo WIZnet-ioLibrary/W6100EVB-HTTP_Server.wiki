@@ -44,7 +44,7 @@ best fits for low-end Non-OS devices connecting to Ethernet for the Internet of 
     <img width="60%" src="Setting_03.png" />
   </p>
 
-  - ① Click Debug icon or Key F11  <br>
+  - Click Debug icon or Key F11  <br>
   <p align="center">
     <img width="60%" src="Setting_04.png" />
   </p>
