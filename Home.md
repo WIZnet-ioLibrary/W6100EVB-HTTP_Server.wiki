@@ -1,5 +1,5 @@
 Welcome to the W6100EVB-HTTP_Server wiki!
-[Setting_08.png](file:///C:/Users/becky/Pictures/Setting_08.png)
+
 # Index
 - [HTTP Server Example for W6100-EVB](#HTTP-Server-Example-for-W6100-EVB)
 - [Hardware Environment](#Hardware-Environment)
